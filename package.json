@@ -1,0 +1,34 @@
+{
+  "name": "anera-clinic-app",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:all": "node -e \"const { spawn } = require('child_process'); const server = spawn('npm', ['run', 'dev:server'], { stdio: 'inherit', shell: true }); const web = spawn('npm', ['run', 'dev'], { stdio: 'inherit', shell: true }); const shutdown = () => { server.kill(); web.kill(); process.exit(); }; process.on('SIGINT', shutdown); process.on('SIGTERM', shutdown);\"",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "npm run preview",
+    "dev:server": "cd server && npm run dev",
+    "start:server": "cd server && npm start",
+    "test:api": "cd server && node api-test.js",
+    "test": "npm run test:api && npm run build"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.18.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-router-dom": "^5.3.3",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.1"
+  }
+}

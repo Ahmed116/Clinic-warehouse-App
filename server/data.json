@@ -1,0 +1,340 @@
+{
+  "inventory": [
+    {
+      "id": "inv-101",
+      "itemName": "Amoxicillin 500mg Capsules",
+      "expiryDate": "2028-02-28",
+      "batchNumber": "AMX-500-A12",
+      "uom": "Box of 100",
+      "source": "Antibiotics",
+      "donorName": "UNICEF",
+      "arrivalDate": "2026-07-10",
+      "currentQuantity": 540,
+      "storageConditions": "Store below 25C in dry area",
+      "shipmentName": "July Relief Batch A",
+      "isPendingDeletion": false,
+      "deletedBy": null,
+      "pendingEdit": {
+        "itemName": "Amoxicillin 500mg Capsules",
+        "expiryDate": "2028-02-28",
+        "batchNumber": "AMX-500-A12",
+        "uom": "Box of 100",
+        "source": "Antibiotics",
+        "donorName": "UNICEF",
+        "arrivalDate": "2026-07-10",
+        "currentQuantity": 500,
+        "storageConditions": "Store below 25C in dry area",
+        "shipmentName": "July Relief Batch A"
+      },
+      "pendingEditBy": "Warehouse Admin"
+    },
+    {
+      "id": "inv-102",
+      "itemName": "Paracetamol 500mg Tablets",
+      "expiryDate": "2028-09-30",
+      "batchNumber": "PAR-500-C07",
+      "uom": "Box of 500",
+      "source": "Analgesics",
+      "donorName": "WHO",
+      "arrivalDate": "2026-07-10",
+      "currentQuantity": 1100,
+      "storageConditions": "Room temperature 15-25C",
+      "shipmentName": "July Relief Batch A",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "inv-103",
+      "itemName": "Oral Rehydration Salts Sachets",
+      "expiryDate": "2029-01-31",
+      "batchNumber": "ORS-88-B",
+      "uom": "Box of 50",
+      "source": "Hydration Therapy",
+      "donorName": "WHO",
+      "arrivalDate": "2026-07-12",
+      "currentQuantity": 760,
+      "storageConditions": "Store in cool dry place",
+      "shipmentName": "Pediatric Urgent Batch",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "inv-104",
+      "itemName": "Ciprofloxacin 250mg Suspension",
+      "expiryDate": "2027-05-20",
+      "batchNumber": "CIP-S-34",
+      "uom": "Bottle 100ml",
+      "source": "Antibiotics",
+      "donorName": "MSF",
+      "arrivalDate": "2026-07-15",
+      "currentQuantity": 170,
+      "storageConditions": "Protect from direct sunlight",
+      "shipmentName": "Pediatric Urgent Batch",
+      "isPendingDeletion": false,
+      "deletedBy": null,
+      "pendingEdit": {
+        "itemName": "Ciprofloxacin 250mg Suspension",
+        "expiryDate": "2027-06-15",
+        "batchNumber": "CIP-S-34",
+        "uom": "Bottle 100ml",
+        "source": "Antibiotics",
+        "donorName": "MSF",
+        "arrivalDate": "2026-07-15",
+        "currentQuantity": 220,
+        "storageConditions": "Protect from direct sunlight",
+        "shipmentName": "Pediatric Urgent Batch"
+      },
+      "pendingEditBy": "admin"
+    },
+    {
+      "id": "inv-105",
+      "itemName": "Insulin Glargine 100 U/ml Pen",
+      "expiryDate": "2027-12-31",
+      "batchNumber": "INS-G-19",
+      "uom": "Box of 5 pens",
+      "source": "Endocrine Care",
+      "donorName": "International Red Cross",
+      "arrivalDate": "2026-07-18",
+      "currentQuantity": 92,
+      "storageConditions": "Refrigerate between 2C and 8C",
+      "shipmentName": "Chronic Care Support",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "inv-106",
+      "itemName": "Metformin 850mg Tablets",
+      "expiryDate": "2028-04-30",
+      "batchNumber": "MET-850-21",
+      "uom": "Box of 60",
+      "source": "Chronic Disease",
+      "donorName": "International Red Cross",
+      "arrivalDate": "2026-07-18",
+      "currentQuantity": 680,
+      "storageConditions": "Store at 20-25C",
+      "shipmentName": "Chronic Care Support",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "inv-107",
+      "itemName": "Amlodipine 5mg Tablets",
+      "expiryDate": "2028-06-30",
+      "batchNumber": "AML-5-09",
+      "uom": "Box of 30",
+      "source": "Cardiovascular",
+      "donorName": "International Red Cross",
+      "arrivalDate": "2026-07-18",
+      "currentQuantity": 430,
+      "storageConditions": "Protect from moisture",
+      "shipmentName": "Chronic Care Support",
+      "isPendingDeletion": false,
+      "deletedBy": null,
+      "pendingEdit": {
+        "itemName": "Amlodipine 5mg Tablets",
+        "expiryDate": "2026-08-31",
+        "batchNumber": "AML-5-09",
+        "uom": "Box of 30",
+        "source": "Cardiovascular",
+        "donorName": "International Red Cross",
+        "arrivalDate": "2026-07-18",
+        "currentQuantity": 430,
+        "storageConditions": "Protect from moisture",
+        "shipmentName": "Chronic Care Support"
+      },
+      "pendingEditBy": "Warehouse Admin"
+    },
+    {
+      "id": "inv-108",
+      "itemName": "Ceftriaxone 1g Injection Vial",
+      "expiryDate": "2027-03-31",
+      "batchNumber": "CEF-1G-44",
+      "uom": "Vial",
+      "source": "Emergency Injections",
+      "donorName": "Global Health Partners",
+      "arrivalDate": "2026-07-08",
+      "currentQuantity": 140,
+      "storageConditions": "Store below 25C and protect from light",
+      "shipmentName": "Emergency Reserve",
+      "isPendingDeletion": true,
+      "deletedBy": "admin"
+    }
+  ],
+  "dispatchOrders": [
+    {
+      "id": "disp-201",
+      "orderId": "REQ-2026-RAFAH-003",
+      "itemId": "inv-106",
+      "itemName": "Metformin 850mg Tablets",
+      "quantityRequested": 120,
+      "quantitySupplied": 120,
+      "remainingStock": 680,
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "disp-202",
+      "orderId": "REQ-2026-RAFAH-003",
+      "itemId": "inv-107",
+      "itemName": "Amlodipine 5mg Tablets",
+      "quantityRequested": 90,
+      "quantitySupplied": 75,
+      "remainingStock": 430,
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "disp-203",
+      "orderId": "REQ-2026-GAZA-009",
+      "itemId": "inv-102",
+      "itemName": "Paracetamol 500mg Tablets",
+      "quantityRequested": 300,
+      "quantitySupplied": 200,
+      "remainingStock": 1100,
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "disp-204",
+      "orderId": "REQ-2026-GAZA-009",
+      "itemId": "inv-103",
+      "itemName": "Oral Rehydration Salts Sachets",
+      "quantityRequested": 200,
+      "quantitySupplied": 160,
+      "remainingStock": 760,
+      "isPendingDeletion": false,
+      "deletedBy": null
+    }
+  ],
+  "approvalQueue": [
+    {
+      "id": "apr-301",
+      "itemId": "inv-108",
+      "itemName": "Ceftriaxone 1g Injection Vial",
+      "deletedBy": "admin"
+    },
+    {
+      "id": "apr-302",
+      "itemId": "inv-104",
+      "itemName": "Ciprofloxacin 250mg Suspension",
+      "deletedBy": "admin",
+      "type": "edit",
+      "pendingEdit": {
+        "itemName": "Ciprofloxacin 250mg Suspension",
+        "expiryDate": "2027-06-15",
+        "batchNumber": "CIP-S-34",
+        "uom": "Bottle 100ml",
+        "source": "Antibiotics",
+        "donorName": "MSF",
+        "arrivalDate": "2026-07-15",
+        "currentQuantity": 220,
+        "storageConditions": "Protect from direct sunlight",
+        "shipmentName": "Pediatric Urgent Batch"
+      }
+    },
+    {
+      "id": "apr-303",
+      "itemId": "req-402",
+      "itemName": "Supply Request: REQ-2026-DEIR-011",
+      "deletedBy": "admin",
+      "type": "request"
+    },
+    {
+      "id": "fcfc5aea-a36d-4acf-9534-add88e31317b",
+      "itemId": "inv-107",
+      "itemName": "Amlodipine 5mg Tablets",
+      "deletedBy": "Warehouse Admin",
+      "type": "edit",
+      "pendingEdit": {
+        "itemName": "Amlodipine 5mg Tablets",
+        "expiryDate": "2026-08-31",
+        "batchNumber": "AML-5-09",
+        "uom": "Box of 30",
+        "source": "Cardiovascular",
+        "donorName": "International Red Cross",
+        "arrivalDate": "2026-07-18",
+        "currentQuantity": 430,
+        "storageConditions": "Protect from moisture",
+        "shipmentName": "Chronic Care Support"
+      }
+    },
+    {
+      "id": "7dccbe18-abb3-4146-bd2c-c798904d06b4",
+      "itemId": "inv-101",
+      "itemName": "Amoxicillin 500mg Capsules",
+      "deletedBy": "Warehouse Admin",
+      "type": "edit",
+      "pendingEdit": {
+        "itemName": "Amoxicillin 500mg Capsules",
+        "expiryDate": "2028-02-28",
+        "batchNumber": "AMX-500-A12",
+        "uom": "Box of 100",
+        "source": "Antibiotics",
+        "donorName": "UNICEF",
+        "arrivalDate": "2026-07-10",
+        "currentQuantity": 500,
+        "storageConditions": "Store below 25C in dry area",
+        "shipmentName": "July Relief Batch A"
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-401",
+      "orderId": "REQ-2026-NUSEIRAT-010",
+      "lines": [
+        {
+          "itemId": "inv-101",
+          "itemName": "Amoxicillin 500mg Capsules",
+          "quantityRequested": 120
+        },
+        {
+          "itemId": "inv-104",
+          "itemName": "Ciprofloxacin 250mg Suspension",
+          "quantityRequested": 45
+        }
+      ],
+      "status": "open",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    },
+    {
+      "id": "req-402",
+      "orderId": "REQ-2026-DEIR-011",
+      "lines": [
+        {
+          "itemId": "inv-102",
+          "itemName": "Paracetamol 500mg Tablets",
+          "quantityRequested": 150
+        },
+        {
+          "itemId": "inv-103",
+          "itemName": "Oral Rehydration Salts Sachets",
+          "quantityRequested": 120
+        }
+      ],
+      "status": "open",
+      "isPendingDeletion": true,
+      "deletedBy": "admin"
+    },
+    {
+      "id": "req-403",
+      "orderId": "REQ-2026-RAFAH-003",
+      "lines": [
+        {
+          "itemId": "inv-106",
+          "itemName": "Metformin 850mg Tablets",
+          "quantityRequested": 120
+        },
+        {
+          "itemId": "inv-107",
+          "itemName": "Amlodipine 5mg Tablets",
+          "quantityRequested": 90
+        }
+      ],
+      "status": "fulfilled",
+      "isPendingDeletion": false,
+      "deletedBy": null
+    }
+  ]
+}
